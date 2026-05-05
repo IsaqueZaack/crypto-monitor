@@ -16,6 +16,5 @@ import com.github.IsaqueZaack.crypto_monitor.ui.theme.CryptomonitorTheme
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        enableEdgeToEdge()
     }
 }
